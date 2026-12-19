@@ -15,6 +15,15 @@ Silent 42s teaser · [16:9](demo/showreel/out/finley-showreel-16x9.mp4) · [9:16
 
 The walkthrough below is **Finley**, a personal finance dashboard for a solo consultant. Same product at every stage. All figures in the prototype are sample data.
 
+## `ai-prd`: one skill for any agent (this fork)
+
+[`skills/ai-prd/`](skills/ai-prd/SKILL.md) is the same six stages as a single portable skill, adapted from
+Luis Cielak's rules. It adds a review or hands-off mode, makes the look and the build target inputs, checks
+business promises at the PRD, and has a script that stops an agent from writing the design after the code.
+
+Copy that folder to `~/.agents/skills/ai-prd`, or to `.agents/skills/ai-prd` inside a project for cloud agents.
+An agent that can't load skills can be told: "Read `skills/ai-prd/SKILL.md` in this repo and follow it."
+
 ## The path
 
 <picture>
