@@ -33,7 +33,8 @@ State which mode you are in with your first message.
 In both modes, ask the **opening questions** once, together, before the brief:
 
 1. Who is it for, and what should they be able to do at the end?
-2. What should it look like? (A site, brand, design file or preset to follow.)
+2. What should it look like? (A site, brand, design file, preset or saved references to follow.) Should
+   it match something you already have, or look like its own thing?
 3. What should it be built with, and where will it run?
 4. Who hosts it, who pays, and who owns the accounts and data?
 5. What must it not do, say or include?
@@ -100,4 +101,7 @@ approved.
 - **Sample data leaks.** Static titles, meta and Open Graph tags keep the sample name after the data
   file changes, and link previews read those without running JavaScript.
 - **Notes in the deploy folder get published.** Keep READMEs and owner-only pages out of what ships.
+- **An open look becomes the default look.** With no direction, agents drift to the same page: cream
+  background, dark panel, elegant serif, big rounded cards. New colors don't fix it. Settle the look in
+  the brief.
 - **Brand colors can fail contrast.** Test the supplied palette too, not just the colors you add.

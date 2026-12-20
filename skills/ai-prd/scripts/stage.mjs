@@ -29,6 +29,10 @@ const count = (dir) => (existsSync(dir) ? readdirSync(dir).filter((f) => f !== '
 function problems(stage) {
   const out = stage.files.filter(isEmpty).map((f) => `missing or empty: ${f}`);
   if (stage.dir && count(stage.dir) < stage.min) out.push(`${stage.dir} needs at least ${stage.min} file(s)`);
+  if (stage.id === 'brief' && !isEmpty('docs/design-brief.md')) {
+    const brief = readFileSync('docs/design-brief.md', 'utf8');
+    if (/^\W*look\W+not given/im.test(brief)) out.push('the brief has no look; choose one before moving on');
+  }
   if (stage.id === 'midfi' && !isEmpty('design/wireframes/midfi/ui.html')) {
     const html = readFileSync('design/wireframes/midfi/ui.html', 'utf8');
     if (/<iframe[^>]+src=["'][^"']*\bapp\//i.test(html)) out.push('ui.html embeds app/; mid-fi needs its own markup');

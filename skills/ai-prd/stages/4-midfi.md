@@ -1,7 +1,7 @@
 # Stage 4: mid-fi
 
 **Role:** product designer. **Reads:** lo-fi. **Writes:** `design/wireframes/midfi/`. Hierarchy,
-components and states, in a neutral style.
+components and states, in neutral colors. Layout, density and corners follow the look in the brief.
 
 - `tokens.md`: spacing, type, radius, shadow, neutral and semantic color roles. If a design system
   exists, map to it instead of inventing one
